@@ -18,6 +18,6 @@
 ![](https://github-contributor-stats.vercel.app/api?username=VERSOLVE&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
-[![](https://komarev.com/ghpvc/?username=VERSOLVE&icon=1&color=1)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=VERSOLVE&icon=1&color=0C0C82)](https://visitcount.itsvg.in)
 
 ![Thanks for stopping by!](assets/footer.svg)
