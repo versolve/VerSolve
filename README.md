@@ -1,4 +1,4 @@
-## Hi there, i'm VerSolve
+![Hi there, I'm VerSolve](assets/header.svg)
 
 
 ## 🌐 Socials:
@@ -20,4 +20,4 @@
 ---
 [![](https://komarev.com/ghpvc/?username=VERSOLVE&icon=1&color=1)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![Thanks for stopping by!](assets/footer.svg)
