@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="100" viewBox="0 0 980 100" role="img" aria-labelledby="title">
+  <title id="title">Thanks for stopping by!</title>
+  <defs>
+    <linearGradient id="night">
+      <stop stop-color="#0a1023"/>
+      <stop offset=".52" stop-color="#18163b"/>
+      <stop offset="1" stop-color="#181139"/>
+    </linearGradient>
+    <linearGradient id="signal">
+      <stop stop-color="#66e5ff"/>
+      <stop offset="1" stop-color="#c091ff"/>
+    </linearGradient>
+    <path id="trace-left" d="M58 50h119l12-12h64l12 12h59" pathLength="100"/>
+    <path id="trace-right" d="M922 50H803l-12 12h-64l-12-12h-59" pathLength="100"/>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .pulse { animation: pulse 4.8s linear infinite; }
+      .pulse-late { animation-delay: -2.4s; }
+    }
+    @keyframes pulse { to { stroke-dashoffset: -100; } }
+  </style>
+
+  <rect x=".5" y=".5" width="979" height="99" rx="20" fill="url(#night)" stroke="#746add" stroke-opacity=".47"/>
+  <g fill="none" stroke-linejoin="round">
+    <use href="#trace-left" stroke="#465080"/>
+    <use href="#trace-right" stroke="#514574"/>
+    <use class="pulse" href="#trace-left" stroke="#66e5ff" stroke-width="2" stroke-dasharray="11 89"/>
+    <use class="pulse pulse-late" href="#trace-right" stroke="#c091ff" stroke-width="2" stroke-dasharray="11 89"/>
+  </g>
+  <circle cx="58" cy="50" r="3" fill="#66e5ff"/>
+  <circle cx="922" cy="50" r="3" fill="#c091ff"/>
+  <path d="M324 46l4 4-4 4-4-4zm332 0l4 4-4 4-4-4z" fill="url(#signal)"/>
+  <text x="490" y="59" text-anchor="middle" fill="#f3f5ff" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="600">Thanks for stopping by!</text>
+</svg>

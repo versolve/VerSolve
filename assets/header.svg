@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="250" viewBox="0 0 980 250" role="img" aria-labelledby="title">
+  <title id="title">Hi there, I'm VerSolve</title>
+  <defs>
+    <linearGradient id="night" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0a1023"/>
+      <stop offset="1" stop-color="#181139"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#5442cf" stop-opacity=".47"/>
+      <stop offset="1" stop-color="#5442cf" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="signal">
+      <stop stop-color="#66e5ff"/>
+      <stop offset=".52" stop-color="#94a8ff"/>
+      <stop offset="1" stop-color="#c091ff"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#94a8ff" opacity=".23"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="980" height="250" rx="22"/>
+    </clipPath>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .orbit { animation: orbit 8s linear infinite; }
+      .orbit-inner { animation: orbit 10s linear infinite reverse; }
+      .cursor { animation: cursor 2.8s ease-in-out infinite; }
+      .star { animation: cursor 4s ease-in-out infinite; }
+      .star-late { animation-delay: -2s; }
+    }
+    @keyframes orbit { to { stroke-dashoffset: -100; } }
+    @keyframes cursor { 50% { opacity: .28; } }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="980" height="250" fill="url(#night)"/>
+    <ellipse cx="761" cy="118" rx="348" ry="206" fill="url(#glow)"/>
+    <rect x="485" width="495" height="250" fill="url(#grid)"/>
+    <rect x="46" y="249" width="888" height="1" fill="url(#signal)" opacity=".5"/>
+  </g>
+  <rect x=".5" y=".5" width="979" height="249" rx="21.5" fill="none" stroke="#746add" stroke-opacity=".47"/>
+
+  <path d="M59 74l7 6-7 6" fill="none" stroke="#66e5ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="82" y="85" fill="#b6c4fd" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="18" letter-spacing="2">HI THERE, I'M</text>
+  <text x="54" y="163" fill="#f3f5ff" font-family="Segoe UI, Arial, sans-serif" font-size="86" font-weight="700" letter-spacing="-2.5">Ver<tspan fill="url(#signal)">Solve</tspan></text>
+  <path d="M59 193h77" stroke="url(#signal)" stroke-width="2" stroke-linecap="round"/>
+  <rect class="cursor" x="145" y="191" width="12" height="4" rx="2" fill="#84e4ff"/>
+
+  <g fill="none" stroke-linecap="round">
+    <ellipse cx="746" cy="125" rx="151" ry="65" transform="rotate(-17 746 125)" stroke="#8991ed" stroke-opacity=".34"/>
+    <ellipse cx="746" cy="125" rx="134" ry="49" transform="rotate(22 746 125)" stroke="#8991ed" stroke-opacity=".26"/>
+    <ellipse class="orbit" cx="746" cy="125" rx="151" ry="65" transform="rotate(-17 746 125)" pathLength="100" stroke="url(#signal)" stroke-width="3" stroke-dasharray="8 92"/>
+    <ellipse class="orbit-inner" cx="746" cy="125" rx="134" ry="49" transform="rotate(22 746 125)" pathLength="100" stroke="#ae8eff" stroke-width="2" stroke-dasharray="5 95"/>
+    <circle cx="746" cy="125" r="81" stroke="#a4a0ff" stroke-opacity=".23" stroke-dasharray="1 7"/>
+  </g>
+
+  <path d="M746 68l50 28v58l-50 28-50-28V96z" fill="#141634" stroke="url(#signal)" stroke-width="1.6"/>
+  <path d="M746 76l43 24v50l-43 24-43-24v-50z" fill="none" stroke="#6866ac" stroke-opacity=".45"/>
+  <path d="M731 115l-11 10 11 10m22-25l-14 30m22-25l11 10-11 10" fill="none" stroke="url(#signal)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="none" stroke-linecap="round">
+    <path class="star" d="M876 48v16m-8-8h16" stroke="#8ae5ff" stroke-width="1.7"/>
+    <path class="star star-late" d="M624 179v12m-6-6h12" stroke="#bc9bff" stroke-width="1.5"/>
+  </g>
+  <circle cx="641" cy="62" r="2" fill="#a891ff" opacity=".7"/>
+  <circle cx="872" cy="187" r="2" fill="#a891ff" opacity=".6"/>
+</svg>
